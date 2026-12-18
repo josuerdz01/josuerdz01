@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180">
+<defs>
+<linearGradient id="sky" gradientUnits="userSpaceOnUse" x2="1000" y2="63"><stop stop-color="#191845"/><stop offset=".69" stop-color="#5b50e6"/><stop offset="1" stop-color="#838bff"/></linearGradient>
+<linearGradient id="water"><stop stop-color="#a6dcff" stop-opacity="0"/><stop offset=".58" stop-color="#c6faff"/><stop offset="1" stop-color="#91edff"/></linearGradient>
+<clipPath id="frame"><rect width="1000" height="180" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1000" height="180" fill="url(#sky)"/>
+<circle cx="780" cy="90" r="49" fill="#ffbe99"/>
+<path fill="url(#sky)" d="M330 145 C460 145 510 43 660 103 C810 163 880 155 1050 23 V185 H330Z"/>
+<g stroke="url(#water)" fill="none" stroke-width="1.6"><path d="M330 145 C460 145 510 43 660 103 S880 155 1050 23"/><path d="M330 149 C460 149 510 52 660 108 S880 150 1050 32"/><path d="M330 153 C460 153 510 61 660 113 S880 145 1050 41"/><path d="M330 157 C460 157 510 70 660 118 S880 140 1050 50"/><path d="M330 161 C460 161 510 79 660 123 S880 135 1050 59"/><path d="M330 165 C460 165 510 88 660 128 S880 130 1050 68"/><path d="M330 169 C460 169 510 97 660 133 S880 125 1050 77"/><path d="M330 173 C460 173 510 106 660 138 S880 120 1050 86"/><path d="M330 177 C460 177 510 115 660 143 S880 115 1050 95"/><path d="M330 181 C460 181 510 124 660 148 S880 110 1050 104"/><path d="M330 185 C460 185 510 133 660 153 S880 105 1050 113"/><path d="M330 189 C460 189 510 142 660 158 S880 100 1050 122"/><path d="M330 193 C460 193 510 151 660 163 S880 95 1050 131"/><path d="M330 197 C460 197 510 160 660 168 S880 90 1050 140"/><path d="M330 201 C460 201 510 169 660 173 S880 85 1050 149"/><path d="M330 205 C460 205 510 178 660 178 S880 80 1050 158"/><path d="M330 209 C460 209 510 187 660 183 S880 75 1050 167"/><path d="M330 213 C460 213 510 196 660 188 S880 70 1050 176"/><path d="M330 217 C460 217 510 205 660 193 S880 65 1050 185"/><path d="M330 221 C460 221 510 214 660 198 S880 60 1050 194"/><path d="M330 225 C460 225 510 223 660 203 S880 55 1050 203"/><path d="M330 229 C460 229 510 232 660 208 S880 50 1050 212"/><path d="M330 233 C460 233 510 241 660 213 S880 45 1050 221"/></g>
+<text x="52" y="112" fill="white" font-family="Helvetica,Arial,sans-serif" font-size="66" letter-spacing="-3" font-weight="700">WaterWiki</text>
+</g></svg>

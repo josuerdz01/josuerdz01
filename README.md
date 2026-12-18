@@ -1,9 +1,11 @@
-# [WaterWiki](https://feature-aws-amplify.d2jfeozf5yoerx.amplifyapp.com/explorar?ciudad=gdl&colonia=104)
+**Soy Josué Omar.** Diseño y desarrollo mapas interactivos y experiencias 3D para la web.
 
-Compara fotos y observaciones de tu colonia para ver cómo cambia el aspecto del agua con el tiempo.
+[![WaterWiki](./agua.svg)](https://feature-aws-amplify.d2jfeozf5yoerx.amplifyapp.com/explorar?ciudad=gdl&colonia=104)
 
-**[Explorar el mapa de Guadalajara →](https://feature-aws-amplify.d2jfeozf5yoerx.amplifyapp.com/explorar?ciudad=gdl&colonia=104)** · [Código](https://github.com/josuerdz01/WaterWiki)
+¿Cómo cambia el agua en tu colonia? En **WaterWiki** puedes comparar fotos y observaciones que comparte la comunidad en distintas fechas.
+
+**[Explorar Guadalajara →](https://feature-aws-amplify.d2jfeozf5yoerx.amplifyapp.com/explorar?ciudad=gdl&colonia=104)**　[Ver código](https://github.com/josuerdz01/WaterWiki)
 
 ---
 
-Otro proyecto · [Marsiano](https://feature-aws-amplify.d252d5j0blc8db.amplifyapp.com/)
+[**Marsiano ↗**](https://feature-aws-amplify.d252d5j0blc8db.amplifyapp.com/) · Un atlas 3D para recorrer Marte desde la órbita hasta la superficie.
