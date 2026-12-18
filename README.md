@@ -6,4 +6,4 @@ Compara fotos y observaciones de tu colonia para ver cómo cambia el aspecto del
 
 ---
 
-Otros proyectos · [Marsiano](https://feature-aws-amplify.d252d5j0blc8db.amplifyapp.com/) · [ADELia](https://github.com/josuerdz01/AdeliaV2)
+Otro proyecto · [Marsiano](https://feature-aws-amplify.d252d5j0blc8db.amplifyapp.com/)
